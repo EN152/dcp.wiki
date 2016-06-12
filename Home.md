@@ -1,1 +1,2 @@
-Welcome to the dcp wiki!
+# Willkommen
+Willkommen auf dem "Disaster Communication Platform"-Wiki. Hier findet ihr u.a. alles!
