@@ -1,1 +1,1 @@
-Disaster Communication Plattform by Emergency Notifications 152
+Disaster Communication Platform by Emergency Notifications 152
