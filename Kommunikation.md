@@ -7,7 +7,8 @@ Klickt man hier auf den kleinen Pfeil, so klappt sich eine Chatbox aus, in der j
 ![](https://github.com/EN152/dcp/blob/master/Wiki/oeffentlkommis2.jpg)  
 
 #### Nachrichten
-Möchte man hingegen direkt mit einem anderen Benutzer in Kontakt treten und auf sein Gesuch/ Gebot reagieren, so klickt man auf den blauen "Kontaktieren" Knopf der am Ende eines jeden Timeline-Posts zu sehen ist.
+Möchte man hingegen direkt mit einem anderen Benutzer in Kontakt treten und auf sein Gesuch/ Gebot reagieren, so klickt man auf den blauen "Kontaktieren" Knopf der unter der Karte eines jeden Timeline-Posts zu sehen ist.
 ![](https://github.com/EN152/dcp/blob/master/Wiki/oeffentlkommis1.jpg)  
 
-Auf dieser Seite ist das Chat-Fenster zu sehen. Hier können sich zwei User untereinander austauschen und festlegen wie und wo das jeweilige Gesuch überbringt wird.
+Auf dieser Seite ist das Chat-Fenster zu sehen. Hier können sich zwei User untereinander austauschen und festlegen wie und wo das jeweilige Gesuch überbringt wird.  
+Bild
