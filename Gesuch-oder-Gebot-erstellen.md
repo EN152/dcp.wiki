@@ -15,3 +15,8 @@ Hat alles funktioniert, erscheint ein neuer Eintrag über dem schon bestehenden,
 ![](https://github.com/EN152/dcp/blob/master/Wiki/aktuellegesuche2.jpg)  
 
 #### Gebot
+Wenn man hingegen ein Gebot hinzufügen möchte, läuft alles sehr ähnlich ab. Wir drücken in der Navi-Leiste auf "Bieten" und gelangen so nun wieder zu der Seite, auf der wir angeben, ob wir etwas "Materielles" oder "Immaterielles" anbieten können. Wir entscheiden uns für "Immaterielles".
+<Bild>
+Man wird nun wieder auf eine gebots-spezifische Timeline weitergeleitet. Hier klicken wir auf den blauen Knopf "Neu" und füllen das Formular aus.
+<Bild>
+Sind wir fertig drücken wir auf grün "Erstellen" und wie man sieht erscheint unser Eintrag ganz oben auf der Gebote-Timeline.
