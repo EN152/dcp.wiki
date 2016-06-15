@@ -9,6 +9,6 @@ Nun kann sich der User mit seinem erstellten Account einloggen. Optional kann er
 ![](https://github.com/EN152/dcp/blob/master/Wiki/anmelden.jpg)  
 
 ## Übersichtsseite - Die Timeline
-Hat alles funktioniert befindet man sich auf der Übersichtsseite der DCP. Von hier aus kann der User nun alle Funktionen der Webseite nutzen. 
+Hat alles funktioniert befindet man sich auf der Übersichtsseite der DCP. Von hier aus kann der User nun alle Funktionen der Webseite nutzen.  
 Es ist ihm also möglich bereits vorhandene Gesuche/ Gebote zu sehen, Neue zu erstellen, mit anderen Usern zu kommunizieren, die Übersichtsseite zu filtern, Wissen auszutauschen oder Einträge hervorzuheben.
 ![](https://github.com/EN152/dcp/blob/master/Wiki/uebersicht.jpg)  
