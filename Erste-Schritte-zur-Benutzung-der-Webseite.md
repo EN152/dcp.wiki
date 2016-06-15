@@ -1,10 +1,10 @@
 #### Registrieren
 Um die Funktionen dieser Webseite benutzen zu können muss der User sich als aller erstes registrieren.
-Man klickt also auf **Registrieren** und gibt folgende Daten ein: Benutzername, E-Mail und Passwort (2x).Wenn man dies erfolgreich getan hat und auf den grünen Knopf "Registrieren" drückt, wird wieder man zur Anmeldeseite zurückgeleitet.  
+Man klickt also auf *Registrieren* und gibt folgende Daten ein: Benutzername, E-Mail und Passwort (2x). Wenn man dies erfolgreich getan hat und auf den grünen Knopf **Registrieren** drückt, wird wieder man zur Anmeldeseite zurückgeleitet.  
 
 ![](https://github.com/EN152/dcp/blob/master/Wiki/registrieren.jpg).  
 #### Anmelden
-Nun kann sich der User mit seinem erstellten Account einloggen. Optional kann er unmittelbar eine Katastrophe, die ihn betrifft, auswählen, damit er alle relevanten Informationen zu ihr erhält. Schließlich klickt man auf den blauen Knopf "Einloggen".  
+Nun kann sich der User mit seinem erstellten Account einloggen. Optional kann er unmittelbar eine Katastrophe, die ihn betrifft, auswählen, damit er alle relevanten Informationen zu ihr erhält. Schließlich klickt man auf den blauen Knopf **Einloggen**.  
 
 ![](https://github.com/EN152/dcp/blob/master/Wiki/anmelden.jpg)  
 
@@ -14,4 +14,4 @@ Es ist ihm also möglich bereits vorhandene Gesuche/ Gebote zu sehen, Neue zu er
 
 ![](https://github.com/EN152/dcp/blob/master/Wiki/uebersicht.jpg)  
 
-Dem User ist es möglich sich anhand der seitlichen Leiste durch die einzelnen Aspekte der DCP genaustens zu navigieren. Des Weiteren dienen die großen bunten Schaltflächen zum einen als Statistik wie viel auf der Webseite los ist, zum anderen kann man durch sie schneller auf entsprechende Seiten weitergeleitet werden.
+Dem User ist es möglich sich anhand der seitlichen Leiste durch die einzelnen Aspekte der DCP genausten zu navigieren. Des Weiteren dienen die großen bunten Schaltflächen zum einen als Statistik wie viel auf der Webseite los ist, zum anderen kann man durch sie schneller auf entsprechende Seiten weitergeleitet werden.
