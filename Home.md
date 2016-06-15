@@ -6,4 +6,4 @@ Willkommen auf dem "Disaster Communication Platform"-Wiki. Hier findet ihr Anlei
 * [Kommunikation](https://github.com/EN152/dcp/wiki/Kommunikation)
 * [Bump und Löschen](https://github.com/EN152/dcp/wiki/Bump-und-Löschen)
 * [Filtern und Suchen](https://github.com/EN152/dcp/wiki/Filtern-und-Suchen)
-* Technische Hintergründe
+* [Technische Hintergründe](https://github.com/EN152/dcp/wiki/Technische-Hintergründe)
