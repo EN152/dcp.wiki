@@ -4,5 +4,6 @@ Willkommen auf dem "Disaster Communication Platform"-Wiki. Hier findet ihr u.a. 
 * Erste Schritte zur Benutzung der Webseite
 * Gesuch/ Gebot erstellen
 * Kommunikation
-+ Kommentieren
-+ Nachrichten
+* Bump-Funktion
+* Filtern und Suchen
+
