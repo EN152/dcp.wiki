@@ -10,7 +10,7 @@ Nun kann sich der User mit seinem erstellten Account einloggen. Optional kann er
 
 #### Übersichtsseite - Die Timeline
 Hat alles funktioniert befindet man sich auf der Übersichtsseite der DCP. Von hier aus kann der User nun alle Funktionen der Webseite nutzen.  
-Es ist ihm also möglich bereits vorhandene Gesuche/ Gebote zu sehen, Neue zu erstellen, mit anderen Usern in Kontakt zu treten, die Timeline zu filtern, Wissen auszutauschen oder Einträge hervorzuheben. 
+Es ist ihm also möglich bereits vorhandene Gesuche/ Gebote zu sehen, Neue zu erstellen, mit anderen Usern in Kontakt zu treten, die Timeline zu filtern, Wissen auszutauschen oder Einträge hervorzuheben. Außerdem hat er weiterhin die Möglichkeit eine ihn betreffende Katastrophe auszuwählen, durch das Auswahlfeld oben rechts in der Ecke.
 
 ![](https://github.com/EN152/dcp/blob/master/Wiki/uebersicht.jpg)  
 
