@@ -1,4 +1,4 @@
-### Registrieren
+#### Registrieren
 Um die Funktionen dieser Webseite benutzen zu können muss der User sich als aller erstes registrieren.
 Man klickt also auf **Registrieren** und gibt folgende Daten ein: Benutzername, E-Mail und Passwort (2x).Wenn man dies erfolgreich getan hat und auf den grünen Knopf "Registrieren" drückt, wird wieder man zur Anmeldeseite zurückgeleitet.  
 
