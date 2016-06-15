@@ -1,1 +1,5 @@
-Sie möchten alle Einträge zu einem bestimmen Thema?
+Möchte der User alle Einträge in seiner Umgebung, zu materiellen Gütern oder zu einem bestimmten Thema in seiner Timeline anzeigen lassen, so ist dies mit der Filter- und Suchfunktion möglich.
+#### Filtern
+#### Suchen
+Reichen die Kategorien in der Filterfunktion nicht aus und man möchte spezifischer suchen, so kann man direkt nach einem Wort die gesamte Timeline durchsuchen lassen. Dafür findet sich rechts oben in der Ecke ein Textfeld, in dem man dieses Wort eingeben und anschließend auf **Suchen** klingen kann. Die Timeline zeigt danach nur noch Einträge in denen dieses Wort auftaucht.
+![](https://github.com/EN152/dcp/blob/master/Wiki/uebersicht.jpg)
