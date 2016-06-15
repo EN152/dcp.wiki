@@ -2,6 +2,6 @@ Sie können auf ein spezielles Gesuch/ Gebot antworten oder möchten zu einem Ei
 
 #### Kommentieren
 Ausgehend von jeder Timeline-Seite auf der man sich befindet, enthält jeder Eintrag am Ende eine Leiste "öffentliche Kommentare". Klickt man hier auf den kleinen Pfeil, so klappt sich eine Chatbox aus, in der jeder Benutzer nun eine Anmerkung, eine Frage, ein hilfreicher Tipp o.ä. hinterlassen kann.
-(!)[](https://github.com/EN152/dcp/blob/master/Wiki/oeffentlkommis1.jpg)(!)[](https://github.com/EN152/dcp/blob/master/Wiki/oeffentlkommis2.jpg)  
+![](https://github.com/EN152/dcp/blob/master/Wiki/oeffentlkommis1.jpg)![](https://github.com/EN152/dcp/blob/master/Wiki/oeffentlkommis2.jpg)  
 
 #### Nachrichten
