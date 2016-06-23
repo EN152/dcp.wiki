@@ -21,3 +21,5 @@ Man wird nun wieder auf eine gebots-spezifische Timeline weitergeleitet. Hier kl
 ![](https://github.com/EN152/dcp/blob/master/Wiki/geboterstellen.jpg)  
 Sind wir fertig drücken wir auf grün **Erstellen** und wie man sieht erscheint unser Eintrag ganz oben auf der Gebote-Timeline.  
 ![](https://github.com/EN152/dcp/blob/master/Wiki/aktuellegebote.jpg)  
+
+Hierbei ist dem Nutzer sicher schon aufgefallen, das sich die Buttons unter dem eigenen Eintrag von denen eines Anderen unterscheiden. Unter dem eigenen befinden sich **Bump** und **Löschen**; unter Beiträgen von Anderen erscheinen **Bump**, **Kontaktieren** sowie **Melden**.
