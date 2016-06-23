@@ -13,4 +13,5 @@ Möchte man hingegen direkt mit einem anderen Benutzer in Kontakt treten und auf
 Auf dieser Seite ist das Chat-Fenster zu sehen. Hier können sich zwei User untereinander austauschen und festlegen wie und wo das jeweilige Gesuch überbringt wird.  
 ![](https://github.com/EN152/dcp/blob/wiki/Wiki/kontaktieren2.jpg)
 
-Der Nutzer Test1 kann nun in seinem Nachrichtenverlauf nach diesem Chat suchen. Diesen findet er unter dem Menüpunkt **Dein Profil** -> **Nachrichten**.  
+Der Nutzer Test1 kann nun in seinem Nachrichtenverlauf nach diesem Chat suchen. Diesen findet er unter dem Menüpunkt **Dein Profil** -> **Nachrichten**. Klickt man nun auf den Namen des anderen Users so öffnet sich der Chat.  
+![](https://github.com/EN152/dcp/blob/wiki/Wiki/kontaktieren3.jpg)
