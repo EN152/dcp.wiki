@@ -1,4 +1,4 @@
-Wenn man als User auf ein spezielles Gesuch/ Gebot antworten kann oder zu einem Eintrag in der Timeline nur einen kurzen Kommentar abgeben möchte, so ist dies schnell erledigt.
+Wenn man als User auf ein spezielles Gesuch/ Gebot antworten kann oder zu einem Eintrag in der Timeline nur einen kurzen Kommentar abgeben möchte, so ist dies schnell erledigt. 
 #### Kommentieren
 Ausgehend von jeder Timeline-Seite auf der man sich befindet, enthält jeder Eintrag am Ende eine Leiste "Öffentliche Kommentare". 
 ![](https://github.com/EN152/dcp/blob/master/Wiki/oeffentlkommis1.jpg)  
