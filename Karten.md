@@ -1,0 +1,2 @@
+Um einen besseren Überblick über die aktuellen Katastrophen, Gesuche und Gebote zu bekommen gibt es eine Weltkarte. Auf ihr werden alle Gesuche und Gebote aufgezeigt. Der User gelangt zu der Karte, indem er unter dem Menüpunkt **Orte** auf **Karten** klickt. Auf der folgenden Seite kann man in der Karte rein- und raussoomen, außerdem kann man auf die Markierungen klicken und erhält Informationen zu dem Gesuch/ Gebot.  
+![](https://github.com/EN152/dcp/blob/wiki/Wiki/karte.jpg)
