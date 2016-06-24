@@ -7,5 +7,5 @@ Willkommen auf dem "Disaster Communication Platform"-Wiki. Hier findet ihr Anlei
 * [Bump, Löschen und Melden](https://github.com/EN152/dcp/wiki/Bump,-Löschen-und-Melden)
 * [Filtern und Suchen](https://github.com/EN152/dcp/wiki/Filtern-und-Suchen)
 * [Karten](https://github.com/EN152/dcp/wiki/Karten)
-* [Nuterrollen](https://github.com/EN152/dcp/wiki/Nutzerrollen)
+* [Nutzerrollen](https://github.com/EN152/dcp/wiki/Nutzerrollen)
 * [Technische Hintergründe](https://github.com/EN152/dcp/wiki/Technische-Hintergründe)
