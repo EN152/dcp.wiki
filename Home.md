@@ -9,6 +9,6 @@ Willkommen auf dem "Disaster Communication Platform"-Wiki. Hier findet ihr Anlei
 * [Karten](https://github.com/EN152/dcp/wiki/Karten)
 * [Profil Bearbeiten](https://github.com/EN152/dcp/wiki/Profil-Bearbeiten)
 * [Nutzerrollen](https://github.com/EN152/dcp/wiki/Nutzerrollen)
-* [(N)GO und Staat Funktionen](https://github.com/EN152/dcp/wiki/NGO-und-Staat-Funktionen)
+* [(N)GO und Staat Funktionen](https://github.com/EN152/dcp/wiki/(N)GO-und-Staat-Funktionen)
 * [Admin Funktionen](https://github.com/EN152/dcp/wiki/Admin-Funktionen)
 * [Technische Hintergründe](https://github.com/EN152/dcp/wiki/Technische-Hintergründe)
