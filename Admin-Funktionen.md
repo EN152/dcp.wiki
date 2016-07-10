@@ -1,0 +1,1 @@
+Ist der Nutzer ein Admin, so kann er das gesamte Funktionsspektrum von DCP ausschöpfen, doch verbindet sich hiermit eine große Verantwortung. Im Folgenden werden die zustäztlichen Funktionen für die Admins erkläutert.
