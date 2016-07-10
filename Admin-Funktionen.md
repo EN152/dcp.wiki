@@ -3,7 +3,7 @@ Ist der Nutzer ein Admin, so kann er das gesamte Funktionsspektrum von DCP aussc
 Damit der normale Nutzer die Funktionen auf DCP überhaupt nutzen kann, müssen zuallererst die aktuellen Katastrophen auf der Webseite veröffentlicht werden. Dafür klickt man unter dem Menüpunkt **Administration** auf **Katastrophen**. So gelangt man zur Katastrophenverwaltung, auf welcher man über den blauen **Neue Katastrophe**-Knopf eine neue Katastrophe hinzufügen kann.   
 ![](https://github.com/EN152/dcp/blob/master/Wiki/katastropheerstellen.jpg)
 Man füllt nun das Formular aus und falls dem Admin schon direkt (N)GOs oder Staaten bekannt sind, die sich um diese Katastrophe kümmern, so kann er sie direkt hinzufügen.Sind wir fertig drücken wir auf grün **Erstellen**.  
-![](https://github.com/EN152/dcp/blob/master/Wiki/katastropheerstellen2.jpg)
+![](https://github.com/EN152/dcp/blob/master/Wiki/katastropheerstellen2.jpg)  
 Hat alles funktioniert, so erscheint die neue Katastrophe in der Liste. Dem Admin ist es außerdem möglich Katastrophen zu bearbeiten oder zu löschen.  
 ![](https://github.com/EN152/dcp/blob/master/Wiki/katastropheerstellen3.jpg)
 ####(N)GO hinzufügen
