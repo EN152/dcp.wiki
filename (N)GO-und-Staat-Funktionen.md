@@ -1,0 +1,1 @@
+Wenn der User nun als (N)GO oder Staat auf DCP registriert ist, fügen sich neue Funktionen hinzu, welche im Folgenden erklärt werden.
