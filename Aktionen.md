@@ -6,4 +6,4 @@ Unter **Aktion planen** kann man also eine Aktion erstellen und für andere User
 
 ####Laufende Aktionen
 Hat man dies getan, wird man auf die Seite der laufenden Aktionen weitergeleitet. Nun ist die Veranstaltung für alle Nutzer zugänglich und sie können sich in entsprechende Felder eintragen und angeben, was sie zum Helfen mitbringen. Unterschieden wird immer zwischen Fahrzeugen oder anderen hilfreichen Gegenständen. Scrollt man weiter runter so sieht man noch andere Veranstaltungen.  
-![](https://github.com/EN152/dcp/blob/master/Wik/aktionplanen2.jpg)
+![](https://github.com/EN152/dcp/blob/master/Wiki/aktionplanen2.jpg)
