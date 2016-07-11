@@ -2,5 +2,8 @@ Wenn es darum geht, eine Menge an Menschen für eine Aufräum-, Essenversorgungs
 
 ####Aktion planen
 Unter **Aktion planen** kann man also eine Aktion erstellen und für andere User öffentlich machen. Drückt man also darauf, gelangt man zu einer Seite auf der man das Formular zum Erstellen einer Veranstaltung mit allen relevanten Informationen ausfüllt und schließlich mit grün **Veranstaltung hinzufügen** bestätigt.  
+![](https://github.com/EN152/dcp/blob/master/Wiki/aktionplanen.jpg)
 
-Hat man dies getan, wird man auf die Seite der laufenden Aktionen weitergeleitet. Nun ist die Veranstaltung für alle Nutzer zugänglich und sie können sich in entsprechende Felder eintragen und angeben, was sie zum Helfen mitbringen. Unterschieden wird immer zwischen Fahrzeugen oder anderen hilfreichen Gegenständen.
+####Laufende Aktionen
+Hat man dies getan, wird man auf die Seite der laufenden Aktionen weitergeleitet. Nun ist die Veranstaltung für alle Nutzer zugänglich und sie können sich in entsprechende Felder eintragen und angeben, was sie zum Helfen mitbringen. Unterschieden wird immer zwischen Fahrzeugen oder anderen hilfreichen Gegenständen. Scrollt man weiter runter so sieht man noch andere Veranstaltungen.  
+![](https://github.com/EN152/dcp/blob/master/Wik/aktionplanen2.jpg)
