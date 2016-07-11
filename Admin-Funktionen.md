@@ -16,7 +16,7 @@ Jetzt sieht man in einem weiteren Feld, welche Nutzer eine Einladung erhalten ha
 Nimmt der Nutzer die Anfrage an, so wirt er den (N)GO Mitgliedern hinzugefügt und erscheint in der Liste.
 ![](https://github.com/EN152/dcp/blob/master/Wiki/NGOerstellen4.jpg)  
 #### Staat hinzufügen
-Einen Staat stellt man analog zu den (N)GOs auf der Webseite online. Man klickt auf **Staat** unter Administration, auf den blauen Knopf **Neu**, füllt das Formular aus und bestätigt mit grün. Hat alles funktioniert, so wird man auch hier zur Übersichtsseite weiter geleitet, auf welcher man Nutzer anzeigen sowie hinzufügen kann. Dies läuft wie bei den (N)GOs ab, weswegen es nicht noch einmal aufgeführt wird.  
+Einen Staat stellt man analog zu den (N)GOs auf der Webseite online. Man klickt auf **Staat** unter **Administration**, auf den blauen Knopf **Neu**, füllt das Formular aus und bestätigt mit grün. Hat alles funktioniert, so wird man auch hier zur Übersichtsseite weiter geleitet, auf welcher man Nutzer anzeigen sowie hinzufügen kann. Dies läuft wie bei den (N)GOs ab, weswegen es nicht noch einmal aufgeführt wird.  
 ![](https://github.com/EN152/dcp/blob/master/Wiki/staaterstellen.jpg)
 #### Gebiete
 Wie man wohl bei den (N)GOs sowie bei den Staaten gesehen hat, steht auf der Übersichtsseite, dass "Keine Gebiete gefunden" wurden. Das liegt daran, weil noch kein Gebiet in der jeweiligen Katastrophe erstellt wurde, um welches sich bestimmte (N)GOs oder Staat kümmern möchten. 
